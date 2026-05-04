@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">Gadget Service</string>
+
+    <!-- Navigation -->
+    <string name="menu_home">Home</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_settings">Settings</string>
+
+    <!-- Home Fragment -->
+    <string name="home_welcome_back">Selamat Datang,</string>
+    <string name="home_service_count_format">%1$d gadget sedang di-service</string>
+    <string name="home_nearby_service">Service Terdekat</string>
+    <string name="home_main_services">Layanan Utama</string>
+    <string name="home_create_service">Buat Service</string>
+    <string name="home_history">Riwayat</string>
+    <string name="home_stats_title">Statistik Gadget</string>
+    <string name="home_stats_total">Total Service</string>
+    <string name="home_stats_active">Aktif</string>
+    <string name="home_stats_points">Poin</string>
+
+    <string name="home_title">Halo, Laurens!</string>
+    <string name="home_subtitle">Punya masalah dengan gadgetmu?</string>
+    <string name="home_active_service">Status Service Aktif</string>
+    <string name="home_service_status">Sedang Dikerjakan - Teknisi: Budi</string>
+    <string name="home_service_device">MacBook Pro M2 - Gray</string>
+    <string name="home_service_progress">75% Selesai</string>
+
+    <string name="home_promo_title">Promo Spesial!</string>
+    <string name="home_promo_1">Cashback 50rb Ganti LCD</string>
+    <string name="home_promo_2">Gratis Antar Jemput Unit</string>
+
+    <string name="home_categories_title">Layanan Kami</string>
+    <string name="home_cat_smartphone">Smartphone</string>
+    <string name="home_cat_laptop">Laptop</string>
+    <string name="home_cat_tablet">Tablet</string>
+    <string name="home_cat_watch">Smartwatch</string>
+    <string name="home_cat_audio">Audio</string>
+    <string name="home_cat_console">Console</string>
+    <string name="home_cat_camera">Camera</string>
+    <string name="home_cat_other">Lainnya</string>
+
+    <string name="home_tips_title">Tips &amp; Berita</string>
+    <string name="home_tips_1">Cara merawat baterai agar awet</string>
+    <string name="home_tips_2">Update OS terbaru: Perlukah?</string>
+
+    <!-- Profile Fragment -->
+    <string name="profile_name">Laurens</string>
+    <string name="profile_email">laurens@gadgetservice.com</string>
+    <string name="profile_member_status">Gold Member</string>
+    <string name="profile_balance">GadgetPay</string>
+    <string name="profile_balance_val">Rp 1.250.000</string>
+    <string name="profile_points">Poin Reward</string>
+    <string name="profile_points_val">450 Pts</string>
+    <string name="profile_vouchers">Voucher Saya</string>
+    <string name="profile_vouchers_val">3 Tersedia</string>
+
+    <string name="profile_stats_total">Total</string>
+    <string name="profile_stats_active">Aktif</string>
+    <string name="profile_stats_points">Poin</string>
+
+    <string name="profile_info_title">Informasi Akun</string>
+    <string name="profile_info_name_label">Nama Lengkap</string>
+    <string name="profile_info_email_label">Email</string>
+    <string name="profile_info_phone_label">No. Handphone</string>
+    <string name="profile_btn_edit">Edit Profil</string>
+    <string name="profile_btn_logout">Keluar</string>
+
+    <string name="profile_section_account">Pengaturan Akun</string>
+    <string name="profile_edit">Ubah Profil</string>
+    <string name="profile_devices">Gadget Saya</string>
+    <string name="profile_history">Riwayat Service</string>
+    <string name="profile_payment">Metode Pembayaran</string>
+
+    <string name="profile_section_support">Dukungan</string>
+    <string name="profile_help">Pusat Bantuan</string>
+    <string name="profile_chat">Chat CS (Live)</string>
+    <string name="profile_terms">Syarat &amp; Ketentuan</string>
+    <string name="profile_logout">Keluar Aplikasi</string>
+
+    <!-- Settings Fragment -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_section_security">Keamanan &amp; Privasi</string>
+    <string name="settings_change_password">Ubah Kata Sandi</string>
+    <string name="settings_biometric">Aktifkan Sidik Jari</string>
+    <string name="settings_privacy">Privasi Data</string>
+
+    <string name="settings_section_notif">Notifikasi</string>
+    <string name="settings_notif_service">Update Status Service</string>
+    <string name="settings_notif_promo">Notifikasi Promo</string>
+    <string name="settings_notif_email">Laporan via Email</string>
+
+    <string name="settings_section_app">Aplikasi</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_theme">Tema Aplikasi (Terang/Gelap)</string>
+    <string name="settings_cache">Hapus Cache</string>
+    <string name="settings_about">Tentang Gadget Service</string>
+    <string name="settings_subtitle">Kelola preferensi dan keamanan akun Anda</string>
+    <string name="settings_version">Versi 2.0.1 (Premium)</string>
+</resources>

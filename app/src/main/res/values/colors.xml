@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#212121</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Blue Palette -->
+    <color name="primary">#0D47A1</color>
+    <color name="primary_light">#5472D3</color>
+    <color name="primary_dark">#002171</color>
+
+    <color name="secondary">#1976D2</color>
+    <color name="secondary_light">#63A4FF</color>
+    <color name="secondary_dark">#004BA0</color>
+
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="text_primary">#1A237E</color>
+    <color name="text_secondary">#546E7A</color>
+
+    <color name="accent">#2979FF</color>
+</resources>
